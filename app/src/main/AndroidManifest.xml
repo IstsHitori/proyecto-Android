@@ -38,6 +38,18 @@
             android:name=".HomeActivity"
             android:exported="false" />
 
+        <!-- Actividad Agregar Producto -->
+        <activity
+            android:name=".AddProductActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Actividad Agregar Categoría -->
+        <activity
+            android:name=".AddCategoryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>
