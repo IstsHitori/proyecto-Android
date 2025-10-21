@@ -22,10 +22,10 @@
             <!-- Logo y título -->
             <ImageView
                 android:id="@+id/logo_stitch"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:layout_marginTop="32dp"
-                android:src="@drawable/ic_logo_stitch"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/logo"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />

@@ -6,29 +6,30 @@
     android:layout_marginHorizontal="16dp"
     android:layout_marginVertical="8dp"
     app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="@color/white"
     app:cardElevation="2dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:padding="16dp">
+        android:padding="12dp">
 
         <!-- Imagen del producto -->
         <androidx.cardview.widget.CardView
-            android:layout_width="60dp"
-            android:layout_height="60dp"
-            app:cardBackgroundColor="#F5E6D3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
             app:cardCornerRadius="8dp"
             app:cardElevation="0dp">
 
             <ImageView
                 android:id="@+id/image_product"
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:layout_gravity="center"
-                android:scaleType="centerInside"
-                android:src="@drawable/ic_logo_stitch" />
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_logo_stitch"
+                android:background="@color/white"
+                />
 
         </androidx.cardview.widget.CardView>
 
@@ -36,7 +37,7 @@
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
+            android:layout_marginStart="12dp"
             android:layout_weight="1"
             android:orientation="vertical">
 
@@ -68,6 +69,17 @@
                 android:textSize="12sp" />
 
         </LinearLayout>
+
+        <!-- Botón de opciones -->
+        <ImageView
+            android:id="@+id/button_options"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_vertical"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_menu_more"
+            app:tint="#666" />
 
     </LinearLayout>
 

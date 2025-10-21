@@ -50,6 +50,17 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
+        <!-- Actividad Ver Producto -->
+        <activity
+            android:name=".ViewProductActivity"
+            android:exported="false" />
+
+        <!-- Actividad Editar Producto -->
+        <activity
+            android:name=".EditProductActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>
